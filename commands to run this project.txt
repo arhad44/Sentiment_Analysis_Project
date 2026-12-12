@@ -1,0 +1,3 @@
+commands to run this project 
+python model/train_model.py
+python app.py
