@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sentiment Analysis System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="eyebrow">NLP · MACHINE LEARNING</div>
+      <h1>Sentiment Analysis System</h1>
+      <p>Understand the feeling behind a review using natural language processing.</p>
+    </header>
+    <section class="panel">
+      <h2>Analyse your text</h2>
+      <form method="POST">
+        <label for="review">Enter a review or sentence</label>
+        <textarea id="review" name="review" maxlength="5000"
+          placeholder="Example: The service was excellent and I am very happy..."
+          required>{{ review }}</textarea>
+        <div class="form-bottom">
+          <small>Up to 5,000 characters</small>
+          <button type="submit">Analyse sentiment →</button>
+        </div>
+      </form>
+      {% if error %}<div class="notice error">{{ error }}</div>{% endif %}
+      {% if result %}
+        <div class="result">
+          <div>
+            <div class="result-label">PREDICTED SENTIMENT</div>
+            <div class="sentiment {{ result.sentiment }}">{{ result.sentiment|title }}</div>
+          </div>
+          <div class="confidence">
+            <strong>{{ result.confidence }}%</strong><span>Model confidence</span>
+          </div>
+        </div>
+        <p class="disclaimer">The confidence score is the model's estimated score, not a guarantee of correctness.</p>
+      {% endif %}
+    </section>
+    <section class="panel">
+      <h2>Recent analyses</h2>
+      <p class="muted">Your latest submitted reviews on this device.</p>
+      {% if history %}
+        <div class="history-list">
+          {% for item in history %}
+            <article class="history-item">
+              <p>{{ item.review }}</p>
+              <span class="pill {{ item.sentiment }}">{{ item.sentiment|title }}</span>
+            </article>
+          {% endfor %}
+        </div>
+      {% else %}<p class="empty">Your analysis history will appear here.</p>{% endif %}
+    </section>
+    <footer>Student Capstone Project · Sentiment Analysis using Logistic Regression</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+text,sentiment
+"I love this product, it is amazing",positive
+"The service was excellent and friendly",positive
+"Very happy with my purchase",positive
+"This is a wonderful experience",positive
+"The quality is really good",positive
+"I enjoyed using this application",positive
+"Absolutely fantastic product",positive
+"Highly recommended to everyone",positive
+"The delivery was fast and perfect",positive
+"I am satisfied with the service",positive
+"The staff were helpful and polite",positive
+"Great value for money",positive
+"The product works perfectly",positive
+"I had a pleasant experience",positive
+"Everything was excellent",positive
+"I hate this product",negative
+"The service was very poor",negative
+"Very disappointed with the purchase",negative
+"This is a terrible experience",negative
+"The quality is very bad",negative
+"I will never buy this again",negative
+"Completely useless application",negative
+"Not recommended at all",negative
+"The delivery was late and damaged",negative
+"I am unhappy with the service",negative
+"The staff were rude and unhelpful",negative
+"Waste of money",negative
+"The product stopped working",negative
+"I had a horrible experience",negative
+"Nothing about this was good",negative
+"The product arrived today",neutral
+"I purchased this yesterday",neutral
+"The package contains three items",neutral
+"The meeting is scheduled for Monday",neutral
+"I received the order",neutral
+"This application has five pages",neutral
+"The shop opens at nine",neutral
+"I watched the video",neutral
+"The book has 200 pages",neutral
+"The product is available online",neutral
+"The appointment is at 2 pm",neutral
+"The parcel is on the table",neutral
+"My order number is 12345",neutral
+"The office is located downtown",neutral
+"The item comes in two sizes",neutral
